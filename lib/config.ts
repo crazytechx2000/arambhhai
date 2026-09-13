@@ -10,7 +10,7 @@ export const siteConfig = {
   // Replace with the live Fiverr profile URL once it is ready.
   // Referenced from a single place so it never needs to be hunted down
   // across components.
-  fiverrUrl: "https://www.fiverr.com/", // TODO: replace with official ArambhHai Fiverr profile URL
+  fiverrUrl: "https://www.fiverr.com/s/61YXA0R", // TODO: replace with official ArambhHai Fiverr profile URL
 
   socialLinks: {
     instagram: "", // TODO: add once available
