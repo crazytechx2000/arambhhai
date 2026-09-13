@@ -10,7 +10,7 @@ export function Process() {
         <FadeIn>
           <SectionHeading
             title="A clear path from idea to launch"
-            description="A simple, visible process that keeps your project clear from first conversation to final launch."
+            description="A straightforward process that keeps every step clear — from the first idea to the final launch."
           />
         </FadeIn>
 

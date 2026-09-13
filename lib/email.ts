@@ -2,6 +2,84 @@ import { Resend } from "resend";
 import type { ContactFormValues } from "./validation";
 
 const FROM_ADDRESS = "ArambhHai <team@arambhhai.me>";
+const SITE_URL = "https://www.arambhhai.me";
+const SUPPORT_EMAIL = "team@arambhhai.me";
+
+/**
+ * Footers are table-based with inline styles because most email clients
+ * strip <style> blocks and ignore modern CSS. Kept as one helper so the
+ * legal/company links stay identical across every outbound email.
+ */
+function emailFooter() {
+  const quickLinks: Array<[string, string]> = [
+    ["Website", SITE_URL],
+    ["Our Work", `${SITE_URL}/work`],
+    ["Services", `${SITE_URL}/#services`],
+    ["FAQ", `${SITE_URL}/faq`],
+    ["Contact", `${SITE_URL}/contact`],
+  ];
+
+  const linkStyle =
+    "color:#047857;text-decoration:none;font-size:13px;line-height:1.9;";
+
+  const quickLinksHtml = quickLinks
+    .map(
+      ([label, href]) =>
+        `<a href="${href}" style="${linkStyle}">${label}</a> &nbsp;&middot;&nbsp; `
+    )
+    .join("")
+    .replace(/&nbsp;&middot;&nbsp;\s*$/, "");
+
+  return `
+    <tr>
+      <td style="padding:24px 8px 0;">
+        <table role="presentation" style="width:100%;max-width:600px;margin:0 auto;border-collapse:collapse;border-top:1px solid #dfe7e5;">
+          <tr>
+            <td style="padding:22px 8px 0;text-align:center;">
+              <p style="margin:0;color:#17232b;font-size:15px;font-weight:700;letter-spacing:0.3px;">ArambhHai</p>
+              <p style="margin:6px 0 0;color:#71808a;font-size:12px;line-height:1.7;">
+                Simple, modern websites for growing brands.<br />
+                Custom-built, responsive, and made to last.
+              </p>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:16px 8px 0;text-align:center;">
+              ${quickLinksHtml}
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:14px 8px 0;text-align:center;">
+              <a href="${SITE_URL}/terms" style="color:#71808a;text-decoration:underline;font-size:12px;">Terms &amp; Conditions</a>
+              &nbsp;&nbsp;|&nbsp;&nbsp;
+              <a href="${SITE_URL}/privacy" style="color:#71808a;text-decoration:underline;font-size:12px;">Privacy Policy</a>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:16px 8px 0;text-align:center;color:#71808a;font-size:12px;line-height:1.7;">
+              Questions? Reach us at
+              <a href="mailto:${SUPPORT_EMAIL}" style="color:#047857;text-decoration:none;">${SUPPORT_EMAIL}</a>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:18px 8px 0;text-align:center;color:#9aa6ad;font-size:11px;line-height:1.7;">
+              You are receiving this email because you submitted an enquiry through ${SITE_URL}.
+              This is an automated confirmation &mdash; please do not reply to unsubscribe;
+              instead contact us at ${SUPPORT_EMAIL}.
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:14px 8px 0;text-align:center;color:#9aa6ad;font-size:11px;line-height:1.7;">
+              &copy; ${new Date().getFullYear()} ArambhHai. All rights reserved.
+              This email and any attachments are intended only for the addressed recipient
+              and may contain confidential information.
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  `;
+}
 
 // Instantiated lazily so a missing key doesn't crash the build —
 // it only surfaces when the API route actually tries to send.
@@ -130,12 +208,7 @@ export async function sendCustomerConfirmation(data: ContactFormValues) {
               </table>
             </td>
           </tr>
-          <tr>
-            <td style="padding:20px 8px 0;text-align:center;color:#71808a;font-size:12px;line-height:1.6;">
-              ArambhHai · Simple, modern websites for growing brands<br />
-              <a href="mailto:team@arambhhai.me" style="color:#047857;text-decoration:none;">team@arambhhai.me</a>
-            </td>
-          </tr>
+          ${emailFooter()}
         </table>
       </div>
     `,

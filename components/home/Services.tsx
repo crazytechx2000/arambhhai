@@ -10,7 +10,7 @@ export function Services() {
         <FadeIn>
           <SectionHeading
             title="Websites, built around what you actually need"
-            description="Every project starts from your goals, not a fixed package. Here's what ArambhHai currently builds."
+            description="Every website starts with your goals, content, and audience — never a one-size-fits-all package."
           />
         </FadeIn>
 

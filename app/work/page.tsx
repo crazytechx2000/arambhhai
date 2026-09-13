@@ -39,7 +39,8 @@ export default function WorkPage() {
                       alt={project.title}
                       fill
                       quality={100}
-                      className="object-contain p-1.5"
+                      unoptimized
+                      className="object-cover object-top"
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     />
                   ) : (
@@ -57,8 +58,8 @@ export default function WorkPage() {
                   {project.description}
                 </p>
               </div>
-              <div className="mt-3 flex flex-nowrap items-center justify-between gap-2">
-                <Badge tone="brand" className="shrink-0">
+              <div className="mt-auto flex w-full items-center justify-between gap-2 pt-3">
+                <Badge tone="brand" className="min-w-0 shrink">
                   {project.category}
                 </Badge>
                 {project.liveUrl && (
@@ -68,7 +69,7 @@ export default function WorkPage() {
                     rel="noopener noreferrer"
                     variant="secondary"
                     size="md"
-                    className="ml-auto h-8 min-h-8 shrink-0 px-2.5 text-[12px]"
+                    className="h-8 min-h-8 shrink-0 px-2.5 text-[12px]"
                   >
                     Live Site <ExternalLink size={14} />
                   </Button>

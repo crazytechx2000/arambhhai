@@ -9,30 +9,30 @@ export const processSteps: ProcessStep[] = [
     step: "01",
     title: "Discover",
     description:
-      "We understand your business, audience, goals, and what the website needs to achieve.",
+      "We understand your goals, audience, content, and what your website needs to achieve.",
   },
   {
     step: "02",
     title: "Research & Plan",
     description:
-      "We define the structure, pages, content, and overall visual direction.",
+      "We plan the page structure, content flow, features, and visual direction.",
   },
   {
     step: "03",
     title: "Design",
     description:
-      "We design the interface and full website experience for mobile and desktop.",
+      "We create a clean, intuitive interface that works beautifully across every screen.",
   },
   {
     step: "04",
     title: "Develop",
     description:
-      "We build the responsive website using modern, well-tested technologies.",
+      "We turn the approved design into a fast, responsive website using modern technologies.",
   },
   {
     step: "05",
     title: "Launch",
     description:
-      "We test, optimize, and deploy the site — and stay reachable after launch.",
+      "We test, optimize, and launch your website — with support when you need it.",
   },
 ];

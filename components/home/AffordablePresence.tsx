@@ -4,10 +4,10 @@ import { FadeIn } from "@/components/ui/FadeIn";
 
 const pricing = [
   ["Website", "Starting from ₹799"],
-  ["Additional pages", "₹199 per page"],
-  ["Deployment services", "Only ₹199"],
-  ["Testing preview", "Free temporary testing subdomain"],
-  ["Custom domain", "Only the domain provider's charge"],
+  ["Additional Pages", "₹199 per page"],
+  ["Deployment Service", "Only ₹199"],
+  ["Testing Preview", "Free temporary subdomain for testing and review"],
+  ["Custom Domain", "Only the domain provider's charge"],
 ];
 
 export function AffordablePresence() {
@@ -16,8 +16,8 @@ export function AffordablePresence() {
       <Container>
         <FadeIn>
           <SectionHeading
-            title="Affordable websites, thoughtfully built"
-            description="Start with what you need today and grow with confidence. Final pricing depends on pages, features, and requirements."
+            title="Affordable Digital Presence"
+            description="Professional websites with clear, transparent pricing — pay for what your project actually needs."
           />
         </FadeIn>
 

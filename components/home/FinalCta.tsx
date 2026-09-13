@@ -18,8 +18,8 @@ export function FinalCta() {
             Ready to give your idea a strong start?
           </h2>
           <p className="mt-4 text-[16px] leading-relaxed text-text-muted sm:text-[17px]">
-            Tell us about your project and we&apos;ll get back to you with clear
-            next steps — no pressure, no jargon.
+            Share your idea with us and we&apos;ll come back with clear next steps,
+            practical guidance, and no unnecessary jargon.
           </p>
 
           <div className="mt-8 flex flex-col items-center gap-3 sm:flex-row sm:justify-center">

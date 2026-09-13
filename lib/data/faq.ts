@@ -5,9 +5,9 @@ export interface FaqItem {
 
 export const faqs: FaqItem[] = [
   {
-    question: "What type of websites does ArambhHai build?",
+    question: "What kind of websites does ArambhHai create?",
     answer:
-      "We build personal portfolios, business websites, school promotional sites, small business and shop websites, landing pages, and custom-designed websites — plus redesigns of existing sites.",
+      "We create portfolios, business websites, school websites, small-business sites, landing pages, custom websites, and modern redesigns of existing sites.",
   },
   {
     question: "Do you build responsive websites?",
@@ -43,5 +43,20 @@ export const faqs: FaqItem[] = [
     question: "Can I hire ArambhHai through Fiverr?",
     answer:
       "Yes — once our Fiverr profile is live, you'll find a direct link to it from the site.",
+  },
+  {
+    question: "Can I provide my own custom domain?",
+    answer:
+      "Yes. You can provide your own domain, and we can use it for your website. If you don't have a domain yet, you can also ask ArambhHai to arrange one for you.",
+  },
+  {
+    question: "How much does a custom domain cost?",
+    answer:
+      "If ArambhHai arranges the domain for you, you pay the actual domain price charged by the domain provider or platform, along with any applicable ArambhHai service or setup charge. Domain pricing may vary depending on the domain extension and provider.",
+  },
+  {
+    question: "Are there any additional charges after deployment?",
+    answer:
+      "Any additional work requested after final deployment will be charged separately based on the requirements, scope, features, or changes requested. We will clearly communicate the applicable charges before starting the additional work.",
   },
 ];

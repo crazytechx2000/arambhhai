@@ -2,10 +2,10 @@ import { ShieldCheck, Smartphone, PenTool, Clock } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 
 const points = [
-  { icon: Smartphone, label: "Built mobile-first" },
-  { icon: PenTool, label: "Custom design, not templates" },
-  { icon: ShieldCheck, label: "Clear, honest communication" },
-  { icon: Clock, label: "Realistic project timelines" },
+  { icon: Smartphone, label: "Mobile-first by default" },
+  { icon: PenTool, label: "Designed for you, not templates" },
+  { icon: ShieldCheck, label: "Clear communication, always" },
+  { icon: Clock, label: "Practical timelines, no surprises" },
 ];
 
 export function TrustStrip() {

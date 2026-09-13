@@ -34,7 +34,7 @@ export function Hero() {
           </h1>
 
           <p className="mt-5 text-[16px] leading-relaxed text-text-muted sm:text-[18px]">
-            Custom, responsive websites for businesses, professionals,
+            Modern, responsive websites crafted for businesses, professionals,
             schools, and growing brands.
           </p>
 

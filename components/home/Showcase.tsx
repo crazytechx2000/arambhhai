@@ -55,7 +55,7 @@ export function Showcase() {
           <div>
             <SectionHeading
               title="A look at our work"
-              description="A mix of client and concept projects, each built with the same mobile-first process."
+              description="A selection of websites built with the same focus on clarity, responsiveness, performance, and thoughtful design."
             />
           </div>
         </FadeIn>
@@ -64,7 +64,7 @@ export function Showcase() {
         <div
           ref={projectsScrollerRef}
           onScroll={updateActiveProject}
-          className="mt-8 -mx-5 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-2 [scrollbar-width:none] sm:mx-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 md:grid-cols-4"
+          className="mt-8 -mx-5 flex snap-x snap-mandatory gap-4 overflow-x-auto px-5 pb-2 [scrollbar-width:none] sm:mx-0 sm:grid sm:grid-cols-2 sm:overflow-visible sm:px-0 md:grid-cols-3"
         >
           {featuredProjects.map((project, i) => (
             <FadeIn
@@ -86,7 +86,8 @@ export function Showcase() {
                         alt={project.title}
                         fill
                         quality={100}
-                        className="object-contain p-1.5"
+                        unoptimized
+                        className="object-cover object-top"
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                       />
                     ) : (
@@ -106,15 +107,15 @@ export function Showcase() {
                     </p>
                   </div>
                 </div>
-                <div className="mt-3 flex flex-nowrap items-center justify-between gap-2">
-                  <Badge tone="brand" className="max-w-[58%] shrink-0 truncate">{project.category}</Badge>
+                <div className="mt-auto flex w-full items-center justify-between gap-2 pt-3">
+                  <Badge tone="brand" className="min-w-0 shrink">{project.category}</Badge>
                   {project.liveUrl && (
                     <Button
                       href={project.liveUrl}
                       target="_blank"
                       rel="noopener noreferrer"
                       variant="secondary"
-                      className="ml-auto h-8 min-h-8 shrink-0 px-2 text-[12px]"
+                      className="h-8 min-h-8 shrink-0 px-2 text-[12px]"
                     >
                       Live <ExternalLink size={13} />
                     </Button>
