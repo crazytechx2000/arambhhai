@@ -176,10 +176,7 @@ export async function sendCustomerConfirmation(data: ContactFormValues) {
         <table role="presentation" style="width:100%;max-width:600px;margin:0 auto;border-collapse:collapse;">
           <tr>
             <td style="padding:0 0 18px;text-align:center;">
-              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 390" width="40" height="40" style="display:inline-block;vertical-align:middle;border:0;outline:none;">
-                <polygon points="228,96 336,318 290,318" fill="#0f1117"/>
-                <path d="M42,318 L168,44 C204,16 258,10 292,44 C312,64 300,90 270,96 C244,102 216,92 194,72 L148,318 Z" fill="#e53131"/>
-              </svg>
+              <img src="https://www.arambhhai.me/icon.svg" width="40" height="40" alt="ArambhHai logo" style="display:inline-block;vertical-align:middle;border:0;outline:none;" />
               <span style="display:inline-block;vertical-align:middle;font-family:Arial,Helvetica,sans-serif;font-size:22px;font-weight:800;color:#0f1117;letter-spacing:0.3px;margin-left:4px;">rambhHai</span>
             </td>
           </tr>
