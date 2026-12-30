@@ -3,6 +3,7 @@ import { Plus_Jakarta_Sans } from "next/font/google";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { StickyMobileCTA } from "@/components/layout/StickyMobileCTA";
+import { WhatsAppButton } from "@/components/layout/WhatsAppButton";
 import { ThemeProvider } from "@/app/theme-provider";
 import { siteConfig } from "@/lib/config";
 import "./globals.css";
@@ -22,12 +23,12 @@ export const metadata: Metadata = {
   },
   description: siteConfig.description,
   keywords: [
-    "web development agency",
-    "website design",
-    "business website",
-    "school website",
-    "responsive website design",
+    "static website design",
+    "business portfolio website",
+    "personal portfolio website",
+    "landing page design",
     "website redesign",
+    "web application design",
   ],
   authors: [{ name: siteConfig.name }],
   icons: {
@@ -75,6 +76,7 @@ export default function RootLayout({
           <main className="flex-1">{children}</main>
           <Footer />
           <StickyMobileCTA />
+          <WhatsAppButton />
         </ThemeProvider>
       </body>
     </html>

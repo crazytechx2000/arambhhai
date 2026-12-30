@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Mail, ExternalLink } from "lucide-react";
+import { Mail, ExternalLink, MessageCircle } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { siteConfig } from "@/lib/config";
 import { useTheme } from "@/app/theme-provider";
@@ -30,14 +30,21 @@ export function Footer() {
               <Mail size={16} className={isDark ? "text-brand-primary-light" : "text-brand-primary"} />
               Connect
             </div>
-            <div className="flex flex-col items-center gap-1">
+            <div className="flex flex-col items-center gap-1.5">
               <a
                 href={`mailto:${siteConfig.email}`}
-                className="flex items-center gap-2 text-sm transition-colors hover:text-brand-primary"
+                className="text-sm transition-colors hover:text-brand-primary"
               >
-                <span className={isDark ? "text-text-on-dark-muted" : "text-text-muted"}>
-                  {siteConfig.email}
-                </span>
+                {siteConfig.email}
+              </a>
+              <a
+                href={siteConfig.whatsappUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-sm font-medium text-[#25D366] transition-opacity hover:opacity-85"
+              >
+                <MessageCircle size={14} />
+                <span>WhatsApp: +91 89290 27729</span>
               </a>
               <a
                 href={siteConfig.fiverrUrl}

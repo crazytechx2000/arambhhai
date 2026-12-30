@@ -1,5 +1,4 @@
 import { Hero } from "@/components/home/Hero";
-import { TrustStrip } from "@/components/home/TrustStrip";
 import { Services } from "@/components/home/Services";
 import { WhyArambh } from "@/components/home/WhyArambh";
 import { AffordablePresence } from "@/components/home/AffordablePresence";
@@ -13,7 +12,6 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <TrustStrip />
       <Services />
       <WhyArambh />
       <AffordablePresence />

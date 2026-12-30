@@ -1,21 +1,18 @@
 import { z } from "zod";
 
 export const SERVICE_OPTIONS = [
+  "Business Portfolio",
   "Personal Portfolio",
-  "Business Website",
-  "School Website",
-  "Small Business Website",
   "Landing Page",
-  "Custom Website",
-  "Website Redesign",
-  "UI / Frontend Development",
+  "Website Redesigning",
+  "Web Application Designing",
+  "Custom Static Website",
   "Other",
 ] as const;
 
 export const BUDGET_OPTIONS = [
-  "Under ₹1,000",
-  "₹1,000 – ₹2,500",
-  "₹2,500 – ₹5,000",
+  "₹1,999 – ₹3,000",
+  "₹3,000 – ₹5,000",
   "₹5,000 – ₹10,000",
   "₹10,000 – ₹20,000",
   "₹20,000+",

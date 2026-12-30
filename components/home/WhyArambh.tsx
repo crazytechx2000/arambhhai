@@ -1,51 +1,33 @@
-import {
-  BadgeIndianRupee,
-  FlaskConical,
-  Globe,
-  MessageSquare,
-  MonitorSmartphone,
-  ScanEye,
-} from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { FadeIn } from "@/components/ui/FadeIn";
 import { Button } from "@/components/ui/Button";
 
 const highlights = [
-  "Custom-built, never templated",
-  "Mobile-first development",
-  "Transparent, upfront pricing",
+  "Custom-built static websites, never rigid templates",
+  "Mobile-first layout that adapts to every screen",
+  "Transparent pricing starting from ₹1,999",
 ];
 
 const reasons = [
   {
-    icon: BadgeIndianRupee,
-    title: "Affordable starting prices",
-    description: "Clear pricing from ₹799 with only the features you need.",
+    title: "Starting from ₹1,999",
+    description:
+      "Base static website package includes 2 pages with clean, modern design and clear add-on pricing.",
   },
   {
-    icon: FlaskConical,
-    title: "Free testing subdomain",
-    description: "A temporary preview link to review before anything goes live.",
-  },
-  {
-    icon: ScanEye,
     title: "Live preview before launch",
-    description: "Test every page on real devices and approve the final version.",
+    description:
+      "Review and test every page on your phone and desktop before your site goes live.",
   },
   {
-    icon: MessageSquare,
-    title: "Simple, clear communication",
-    description: "Straightforward updates with no confusing jargon.",
+    title: "Fast static performance",
+    description:
+      "Lightweight code built for quick loading, smooth scrolling, and a clean user experience.",
   },
   {
-    icon: MonitorSmartphone,
-    title: "Responsive on every device",
-    description: "Looks sharp and works smoothly on mobile, tablet, and desktop.",
-  },
-  {
-    icon: Globe,
-    title: "Custom domain support",
-    description: "Go live on your own domain with full setup guidance.",
+    title: "Direct, simple communication",
+    description:
+      "Clear updates at every step — from initial layout to final launch — with no confusing jargon.",
   },
 ];
 
@@ -59,15 +41,9 @@ export function WhyArambh() {
               Why ArambhHai
             </h2>
             <p className="mt-4 text-[16px] leading-relaxed text-text-muted sm:text-[17px]">
-              ArambhHai helps businesses, professionals, and growing brands
-              build a modern online presence that looks credible, works
-              smoothly, and stays easy to use.
-            </p>
-            <p className="mt-4 text-[16px] leading-relaxed text-text-muted sm:text-[17px]">
-              Every website is built from scratch around your goals, content,
-              and audience — never from a fixed template. That means a cleaner
-              design, faster performance, and a site that actually fits what you
-              do, all within a friendly budget.
+              We build modern static websites and web application interfaces for
+              businesses, professionals, and growing brands — designed from
+              scratch around your content and budget.
             </p>
             <ul className="mt-6 space-y-3">
               {highlights.map((item) => (
@@ -77,32 +53,29 @@ export function WhyArambh() {
                 </li>
               ))}
             </ul>
-            <Button href="/about" variant="secondary" className="mt-6 w-fit">
+            <Button href="/about" variant="secondary" className="mt-7 w-fit">
               Learn More
             </Button>
           </FadeIn>
 
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
-            {reasons.map((reason, i) => {
-              const Icon = reason.icon;
-              return (
-                <FadeIn key={reason.title} delay={Math.min(i, 4) * 0.04} className="h-full">
-                  <div className="flex h-full flex-col gap-3 rounded-[var(--radius-md)] border-border bg-background p-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-primary/30 hover:shadow-[0_16px_36px_-20px_rgba(0,114,255,0.35)]">
-                    <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-[var(--radius-sm)] bg-brand-primary/10">
-                      <Icon size={19} className="text-brand-primary" />
+            {reasons.map((reason, i) => (
+              <FadeIn key={reason.title} delay={Math.min(i, 3) * 0.05} className="h-full">
+                <div className="flex h-full flex-col justify-between rounded-[var(--radius-lg)] border border-border bg-background p-5 transition-all duration-300 hover:-translate-y-0.5 hover:border-brand-primary/35 hover:shadow-[0_16px_36px_-22px_rgba(0,114,255,0.3)] sm:p-6">
+                  <div>
+                    <span className="text-[12px] font-semibold text-brand-primary">
+                      0{i + 1}
                     </span>
-                    <div>
-                      <h3 className="text-[15.5px] font-semibold leading-snug text-text">
-                        {reason.title}
-                      </h3>
-                      <p className="mt-1 text-[13.5px] leading-relaxed text-text-muted">
-                        {reason.description}
-                      </p>
-                    </div>
+                    <h3 className="mt-2 text-[16px] font-semibold leading-snug text-text">
+                      {reason.title}
+                    </h3>
+                    <p className="mt-1.5 text-[13.5px] leading-relaxed text-text-muted">
+                      {reason.description}
+                    </p>
                   </div>
-                </FadeIn>
-              );
-            })}
+                </div>
+              </FadeIn>
+            ))}
           </div>
         </div>
       </Container>

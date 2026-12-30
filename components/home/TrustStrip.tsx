@@ -1,22 +1,21 @@
-import { ShieldCheck, Smartphone, PenTool, Clock } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 
 const points = [
-  { icon: Smartphone, label: "Mobile-first by default" },
-  { icon: PenTool, label: "Designed for you, not templates" },
-  { icon: ShieldCheck, label: "Clear communication, always" },
-  { icon: Clock, label: "Practical timelines, no surprises" },
+  "Mobile-first responsive design",
+  "Static websites & web app UI",
+  "Base 2-page package at ₹1,999",
+  "Transparent, project-based pricing",
 ];
 
 export function TrustStrip() {
   return (
-    <section className="border-y border-border bg-surface py-8">
+    <section className="border-y border-border bg-surface py-6">
       <Container>
-        <div className="grid grid-cols-2 gap-6 sm:grid-cols-4">
-          {points.map(({ icon: Icon, label }) => (
+        <div className="grid grid-cols-2 gap-4 sm:grid-cols-4 sm:gap-6">
+          {points.map((label) => (
             <div key={label} className="flex items-center gap-2.5">
-              <Icon size={18} className="shrink-0 text-brand-primary" />
-              <span className="text-[13px] font-medium leading-tight text-text-muted sm:text-[14px]">
+              <span className="h-2 w-2 shrink-0 rounded-full bg-brand-primary" />
+              <span className="text-[13px] font-medium leading-snug text-text-muted sm:text-[14px]">
                 {label}
               </span>
             </div>

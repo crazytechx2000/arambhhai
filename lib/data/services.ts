@@ -1,13 +1,11 @@
 import type { LucideIcon } from "lucide-react";
 import {
-  UserRound,
   Building2,
-  GraduationCap,
-  Store,
+  UserRound,
   Rocket,
-  Wand2,
-  Code2,
   RefreshCw,
+  LayoutTemplate,
+  Code2,
 } from "lucide-react";
 
 export interface Service {
@@ -15,63 +13,56 @@ export interface Service {
   icon: LucideIcon;
   name: string;
   description: string;
+  tag: string;
 }
 
 export const services: Service[] = [
   {
+    id: "business-portfolio",
+    icon: Building2,
+    tag: "Static Website",
+    name: "Business Portfolio",
+    description:
+      "A credible static website with clear service pages and company details, so visitors know what you do and how to reach you.",
+  },
+  {
     id: "personal-portfolio",
     icon: UserRound,
+    tag: "Static Website",
     name: "Personal Portfolio",
     description:
-      "A focused site that shows your skills and work clearly, built to make a strong first impression.",
-  },
-  {
-    id: "business-website",
-    icon: Building2,
-    name: "Business Website",
-    description:
-      "A credible presence with clear service pages, so visitors know what you do and how to reach you.",
-  },
-  {
-    id: "school-website",
-    icon: GraduationCap,
-    name: "School Website",
-    description:
-      "An informational site for admissions, programs, and updates — public-facing, not a management system.",
-  },
-  {
-    id: "small-business-website",
-    icon: Store,
-    name: "Small Business Website",
-    description:
-      "A simple site for shops and local services that needs to load fast and be found on search and maps.",
+      "A focused personal site that showcases your skills, work, and experience clearly to make a strong first impression.",
   },
   {
     id: "landing-page",
     icon: Rocket,
-    name: "Landing Page",
+    tag: "Conversion Focused",
+    name: "Landing Pages",
     description:
-      "A single, focused page built around one goal — a launch, a campaign, or a specific offer.",
-  },
-  {
-    id: "custom-website",
-    icon: Wand2,
-    name: "Custom Website",
-    description:
-      "A layout built entirely around your content and goals, not squeezed into a pre-made template.",
+      "A single, high-impact page built around one clear goal — a product launch, campaign, or specific business offer.",
   },
   {
     id: "website-redesign",
     icon: RefreshCw,
-    name: "Website Redesign",
+    tag: "Modernization",
+    name: "Website Redesigning",
     description:
-      "A modern rebuild of an existing site — cleaner interface, better usability, fully responsive.",
+      "A modern rebuild of your existing site — cleaner interface, faster loading, better usability, and mobile-first layout.",
   },
   {
-    id: "ui-frontend-development",
-    icon: Code2,
-    name: "UI / Frontend Development",
+    id: "web-app-design",
+    icon: LayoutTemplate,
+    tag: "UI / UX Design",
+    name: "Web Application Designing",
     description:
-      "Interface and frontend work on an existing product — pages, components, and interactions built to spec.",
+      "Clean, practical interface and frontend design for web apps, dashboards, and digital tools tailored to your workflow.",
+  },
+  {
+    id: "custom-static-website",
+    icon: Code2,
+    tag: "Tailored Build",
+    name: "Custom Static Websites",
+    description:
+      "Lightweight, fast-loading static websites built from scratch around your content — never squeezed into a rigid template.",
   },
 ];

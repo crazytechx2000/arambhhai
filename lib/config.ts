@@ -2,19 +2,19 @@ export const siteConfig = {
   name: "ArambhHai",
   tagline: "A strong start for your website.",
   description:
-    "ArambhHai designs and builds modern, responsive websites for businesses, professionals, schools, and growing brands — customized, not templated.",
+    "ArambhHai designs and builds modern static websites and web application interfaces for businesses, professionals, and growing brands.",
   url: "https://www.arambhhai.me",
   email: "team@arambhhai.me",
-  phone: "", // optional, replace if a public phone number is available
+  phone: "+91 89290 27729",
+  whatsappNumber: "918929027729",
+  whatsappUrl:
+    "https://wa.me/918929027729?text=Hi%20ArambhHai%2C%20I%20am%20contacting%20you%20from%20your%20website%20for%20an%20enquiry.",
 
-  // Replace with the live Fiverr profile URL once it is ready.
-  // Referenced from a single place so it never needs to be hunted down
-  // across components.
-  fiverrUrl: "https://www.fiverr.com/s/61YXA0R", // TODO: replace with official ArambhHai Fiverr profile URL
+  fiverrUrl: "https://www.fiverr.com/s/61YXA0R",
 
   socialLinks: {
-    instagram: "", // TODO: add once available
-    linkedin: "", // TODO: add once available
+    instagram: "",
+    linkedin: "",
   },
 
   nav: [

@@ -7,56 +7,46 @@ export const faqs: FaqItem[] = [
   {
     question: "What kind of websites does ArambhHai create?",
     answer:
-      "We create portfolios, business websites, school websites, small-business sites, landing pages, custom websites, and modern redesigns of existing sites.",
+      "Our core focus is static websites — including business portfolios, personal portfolios, landing pages, website redesigning, and web application UI designing.",
   },
   {
-    question: "Do you build responsive websites?",
+    question: "What is included in the ₹1,999 starting package?",
     answer:
-      "Yes. Every website we build is designed and tested to work smoothly across mobile, tablet, and desktop.",
+      "The base static website package starts at ₹1,999 and includes 2 pages with a modern, mobile-first responsive design. Final cost depends on your overall project scope and requirements.",
+  },
+  {
+    question: "What are the charges for extra pages, Google Search, subdomain, or email setup?",
+    answer:
+      "Extra pages are ₹299 per page beyond the 2 base pages. Google Search registration is ₹299, free subdomain hosting setup is ₹299, and email service setup is ₹299.",
+  },
+  {
+    question: "Do you build mobile-first responsive websites?",
+    answer:
+      "Yes. Every website we build is designed mobile-first and tested across phones, tablets, and desktops.",
   },
   {
     question: "Can you redesign my existing website?",
     answer:
-      "Yes. We can modernize an outdated site with a cleaner interface, better usability, and a fully responsive layout.",
-  },
-  {
-    question: "Can I request a custom design?",
-    answer:
-      "Yes — every project is designed around your specific goals and content rather than a fixed template.",
-  },
-  {
-    question: "Do you build school websites?",
-    answer:
-      "Yes, we build promotional and informational websites for schools. This covers the public-facing site only — features like a full school management system are a separate future service, not included in a standard school website.",
+      "Yes. We modernize outdated websites with a cleaner interface, better usability, faster performance, and a fully responsive layout.",
   },
   {
     question: "How does the project process work?",
     answer:
-      "We follow five steps: Discuss, Plan, Design, Develop, and Launch. You'll know what's happening at each stage before we move to the next.",
+      "We follow five clear steps: Discuss, Plan, Design, Develop, and Launch. You stay updated at every stage before we move to the next.",
   },
   {
     question: "How do I get a quote?",
     answer:
-      "Use the enquiry form on the Contact page with a few details about your project, and we'll get back to you with next steps.",
-  },
-  {
-    question: "Can I hire ArambhHai through Fiverr?",
-    answer:
-      "Yes — once our Fiverr profile is live, you'll find a direct link to it from the site.",
+      "Use the enquiry form on the Contact page or message us on WhatsApp (+91 89290 27729) with your project details, and we'll get back to you with a clear estimate.",
   },
   {
     question: "Can I provide my own custom domain?",
     answer:
-      "Yes. You can provide your own domain, and we can use it for your website. If you don't have a domain yet, you can also ask ArambhHai to arrange one for you.",
-  },
-  {
-    question: "How much does a custom domain cost?",
-    answer:
-      "If ArambhHai arranges the domain for you, you pay the actual domain price charged by the domain provider or platform, along with any applicable ArambhHai service or setup charge. Domain pricing may vary depending on the domain extension and provider.",
+      "Yes. You can provide your own domain, or ask ArambhHai to help arrange one for you (domain provider charges apply separately).",
   },
   {
     question: "Are there any additional charges after deployment?",
     answer:
-      "Any additional work requested after final deployment will be charged separately based on the requirements, scope, features, or changes requested. We will clearly communicate the applicable charges before starting the additional work.",
+      "Any additional work or new pages requested after final deployment are charged separately based on the updated scope, and we always confirm costs before starting.",
   },
 ];
